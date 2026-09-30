@@ -31,7 +31,7 @@ author_profile: true
   
 - **Lin, L.**, Liu, F. and Liu, J. and Yu, L. (2024). The optimal reinsurance strategy with price-competition between two reinsurers. Scandinavian Actuarial Journal, 2024(8): 1-28. [[<span style="color:green">Journal</span>]](https://www.tandfonline.com/doi/full/10.1080/03461238.2024.2389181)[[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2305.00509) 
 
-- Koike, T., **Lin, L.** and Wang, R. (2024). Joint mixability and notions of negative dependence. Mathematics of Operations Research. 49(4), 2786-2802.[[<span style="color:green">Journal</span>]](https://www.tandfonline.com/doi/full/10.1080/03461238.2024.2389181) [[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2204.11438)
+- Koike, T., **Lin, L.** and Wang, R. (2024). Joint mixability and notions of negative dependence. Mathematics of Operations Research. 49(4), 2786-2802.[[<span style="color:green">Journal</span>]](https://pubsonline.informs.org/doi/10.1287/moor.2022.0121) [[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2204.11438)
 
 - Assa, H., **Lin, L.** and Wang, R. (2024). Calibrating distribution models from PELVE. North American Actuarial Journal, 28(2), 373-406. [[<span style="color:green">Journal</span>]](https://doi.org/10.1080/10920277.2023.2211648)[[<span style="color:green">arXiv</span>]](https://arxiv.org/pdf/2204.08882.pdf)
 
