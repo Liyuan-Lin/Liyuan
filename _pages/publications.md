@@ -7,6 +7,8 @@ author_profile: true
 
 ## Manuscripts
 
+- **Lin, L.**, Sun, L., Wang, R. (2026). Optimal transport and risk measurement for order statistics. *arXiv*: 2611.39372. [[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2611.39372)
+
 - Chen, Y., **Lin, L.**, and Wang, R. (2026). Universal Value-at-Risk superadditivity. *arXiv*: 2606.22884.[[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2606.22884)
 
 - Han, X.,  **Lin, L.**, and Zhao, M. (2025). Empirical estimator of diversification quotient. *arXiv*: 2506.20385.[[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2506.20385)
