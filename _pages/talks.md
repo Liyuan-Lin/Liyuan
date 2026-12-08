@@ -4,6 +4,8 @@ title: "Presentations"
 permalink: /talks/
 author_profile: true
 ---
+- *Universal Value-at-Risk superadditivity*, The 4th International Conference on Actuarial Science, Beijing, China, July 6-8, 2026.
+
 - *Optimal sharing, equilibria, and welfare without risk aversion*, 1st ASTIN Bulletin Conference, Zurich, Switzerland, Jan 14-16, 2026.
   
 - *Diversification Quotient Based on Expectiles*, 2025 Australasian Actuarial Education and Research Symposium, Sydney, Australia, Dec 1-2, 2025.
