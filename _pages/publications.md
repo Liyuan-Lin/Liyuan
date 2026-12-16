@@ -7,7 +7,7 @@ author_profile: true
 
 ## Manuscripts
 
-- Han, X., **Lin, L.** and Wang, J.(2026). Optimal insurance design with expectiles and heterogeneous beliefs. *arXiv*: 2612.23867. [[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2612.23867)
+- Han, X., **Lin, L.** and Wang, J. (2026). Optimal insurance design with expectiles and heterogeneous beliefs. *arXiv*: 2612.23867. [[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2612.23867)
 
 - **Lin, L.**, Sun, L. and Wang, R. (2026). Optimal transport and risk measurement for order statistics. *arXiv*: 2611.39372. [[<span style="color:green">arXiv</span>]](https://arxiv.org/abs/2611.39372)
 
